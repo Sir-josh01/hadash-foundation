@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Backend API and CMS for Hadash Empowerment Foundation",
-  "main": "app.js",
+  "main": "server/app.js",
   "scripts": {
-    "start": "node app.js",
-    "dev": "nodemon app.js"
+    "start": "node server/app.js",
+    "dev": "nodemon server/app.js"
   },
-  "dependencies": {
+    "dependencies": {
     "bcryptjs": "^2.4.3",
     "cloudinary": "^2.11.0",
     "cors": "^2.8.6",

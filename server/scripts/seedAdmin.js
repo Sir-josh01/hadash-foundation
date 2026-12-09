@@ -1,7 +1,7 @@
 import mongoose from 'mongoose';
 import dotenv from 'dotenv';
-import Admin from './models/admin.js';
-import connectDB from './config/database.js';
+import Admin from '../models/admin.js';
+import connectDB from '../config/database.js';
 
 dotenv.config();
 connectDB();
