@@ -5,8 +5,8 @@
   "description": "Backend API and CMS for Hadash Empowerment Foundation",
   "main": "server/app.js",
   "scripts": {
-    "start": "node server/app.js",
-    "dev": "nodemon server/app.js"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
     "dependencies": {
     "bcryptjs": "^2.4.3",
